@@ -1,0 +1,39 @@
+.status-bar {
+    display: flex;
+    align-items: center;
+    height: 30px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+  .status-bars {
+    display: flex;
+    flex-wrap: wrap;
+    height: 30px;
+    margin: 10px;
+    background-color: #ccc;
+  }
+  
+  .status-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    padding: 0 10px;
+    color: #fff;
+    font-size: 12px;
+    text-transform: uppercase;
+  }
+  
+  .status-bar.à_faire {
+    background-color: #d9ecfc;
+  }
+  
+  .status-bar.en_cours {
+    background-color: #ff851b;
+  }
+  
+  .status-bar.terminé {
+    background-color: #2ecc40;
+  }
+  

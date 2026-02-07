@@ -1,0 +1,429 @@
+.loginPage{
+    background-color: #e9ecfa;
+}
+.image{
+    position:absolute;
+    top:12%;
+    left:46%;
+    width:110px;
+    height:110px;
+    box-shadow: 5px 2px 4px rgba(0.5, 0, 0, 0.5);
+}
+
+.admin {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFLzl3ytPGwfSReUQQ0F7WM6NYuCv4s835jA&usqp=CAU");
+    background-size: cover;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    width: 200px;
+    height: 200px;
+  }
+
+ .imageemp{
+
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    margin: 5px;
+ }
+
+ .backC{
+    background-color: #edf7fa;
+    color:white;
+ }
+ .delete{
+    color: red;
+    font-size: 20px;
+ }
+ .edit{
+    color: rgb(168, 168, 34);
+    font-size: 20px;
+ }
+
+
+ .button_acc {
+   position: relative;
+   background-color: #c2fbd7;
+   border-radius: 1000px;
+   box-shadow: rgba(44, 187, 99, .2) 0 -25px 18px -14px inset,rgba(44, 187, 99, .15) 0 1px 2px,rgba(44, 187, 99, .15) 0 2px 4px,rgba(44, 187, 99, .15) 0 4px 8px,rgba(44, 187, 99, .15) 0 8px 16px,rgba(44, 187, 99, .15) 0 16px 32px;
+   color: green;
+   cursor: pointer;
+   display: inline-block;
+   font-family: CerebriSans-Regular,-apple-system,system-ui,Roboto,sans-serif;
+   padding: 7px 20px;
+   text-align: center;
+   text-decoration: none;
+   transition: all 250ms;
+   border: 0;
+   font-size: 16px;
+   user-select: none;
+   -webkit-user-select: none;
+   touch-action: manipulation;
+ }
+ 
+ .button_acc:hover {
+   box-shadow: rgba(44,187,99,.35) 0 -25px 18px -14px inset,rgba(44,187,99,.25) 0 1px 2px,rgba(44,187,99,.25) 0 2px 4px,rgba(44,187,99,.25) 0 4px 8px,rgba(44,187,99,.25) 0 8px 16px,rgba(44,187,99,.25) 0 16px 32px;
+   transform: scale(1.05) rotate(-1deg);
+ }
+
+ 
+ .button_ref{
+   position: absolute;
+   background-color: #f7d5d7;
+   border-radius: 100px;
+   box-shadow: rgba(187, 44, 44, 0.2) 0 -25px 18px -14px inset,rgba(187, 44, 44, 0.15) 0 1px 2px,rgba(187, 44, 51, 0.15) 0 2px 4px,rgba(187, 44, 44, 0.15) 0 4px 8px,rgba(187, 44, 63, 0.15) 0 8px 16px,rgba(187, 44, 44, 0.15) 0 16px 32px;
+   color: red;
+   cursor: pointer;
+   display: inline-block;
+   font-family: CerebriSans-Regular,-apple-system,system-ui,Roboto,sans-serif;
+   padding: 7px 20px;
+   text-align: center;
+   text-decoration: none;
+   transition: all 250ms;
+   border: 0;
+   font-size: 16px;
+   user-select: none;
+   -webkit-user-select: none;
+   touch-action: manipulation;
+   
+ }
+ 
+ .button_ref:hover {
+   box-shadow: rgba(187, 44, 51, 0.35) 0 -25px 18px -14px inset,rgba(187, 44, 44, 0.25) 0 1px 2px,rgba(187, 44, 87, 0.25) 0 2px 4px,rgba(187, 44, 75, 0.25) 0 4px 8px,rgba(187, 44, 44, 0.25) 0 8px 16px,rgba(187, 44, 56, 0.25) 0 16px 32px;
+   transform: scale(1.05) rotate(-1deg);
+ }
+
+ .button-66 {
+   width: 150px;
+   height: 60px;
+   background-color: #0a6bff;
+   border-radius: 4px;
+   border: 0;
+   box-shadow: rgba(1,60,136,.5) 0 -1px 3px 0 inset,rgba(0,44,97,.1) 0 3px 6px 0;
+   box-sizing: border-box;
+   color: #fff;
+   cursor: pointer;
+   display: inherit;
+   font-family: "Space Grotesk",-apple-system,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";
+   font-size: 18px;
+   font-weight: 700;
+   line-height: 24px;
+   margin: 0;
+   padding: 10px 10px;
+   position: relative;
+   text-align: center;
+   user-select: none;
+   -webkit-user-select: none;
+   touch-action: manipulation;
+   vertical-align: baseline;
+   transition: all .2s cubic-bezier(.22, .61, .36, 1);
+ }
+ 
+ .button-66:hover {
+   background-color: #065dd8;
+   transform: translateY(-2px);
+ }
+ 
+ @media (min-width: 768px) {
+   .button-66 {
+     padding: 16px 20px;
+     min-width: 150px;
+   }
+ }
+
+ .h4{
+   margin: auto;
+	letter-spacing: 0.0015em;
+	font-size: 5em;
+	text-shadow: 0 1px #8da1ff, -1px 0 #c0cbff, -1px 2px #8da1ff, -2px 1px #c0cbff,
+		-2px 3px #8da1ff, -3px 2px #c0cbff, -3px 4px #8da1ff, -4px 3px #c0cbff,
+		-4px 5px #8da1ff, -5px 4px #c0cbff, -5px 6px #8da1ff, -6px 5px #c0cbff,
+		-6px 7px #8da1ff, -7px 6px #c0cbff, -7px 8px #8da1ff, -8px 7px #c0cbff;
+	text-align: center;
+ }
+
+ 
+
+
+.start {
+  background-color: #0078d0;
+  border: 0;
+  border-radius: 56px;
+  color: #fff;
+  cursor: pointer;
+  display: inline-block;
+  font-family: system-ui,-apple-system,system-ui,"Segoe UI",Roboto,Ubuntu,"Helvetica Neue",sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  outline: 0;
+  padding: 16px 21px;
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+  transition: all .3s;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  margin-top: 10%;
+  margin-left: 40%;
+}
+
+.start:before {
+  background-color: initial;
+  background-image: linear-gradient(#fff 0, rgba(255, 255, 255, 0) 100%);
+  border-radius: 125px;
+  content: "";
+  height: 50%;
+  left: 4%;
+  opacity: .5;
+  position: absolute;
+  top: 0;
+  transition: all .3s;
+  width: 92%;
+}
+
+.start:hover {
+  box-shadow: rgba(255, 255, 255, .2) 0 3px 15px inset, rgba(0, 0, 0, .1) 0 3px 5px, rgba(0, 0, 0, .1) 0 10px 13px;
+  transform: scale(1.05);
+}
+
+@media (min-width: 768px) {
+  .start {
+    padding: 16px 48px;
+  }
+}
+
+.div{
+   margin-top: 20%;
+   margin-left: 10%;
+}
+.titre{
+   font-size: 30px;
+   font-style: italic;
+   color: #003458;
+   text-shadow: 2px 2px 4px rgba(252, 203, 98, 0.5);
+}
+
+
+.underlined {
+   /*   background: red; */
+     position: relative;
+   }
+
+   
+.underline-clip:after {
+   content: '';
+   position: absolute;
+   top: 95%;
+   width: 150%;
+   aspect-ratio: 5 / 1;
+   left: 50%;
+   transform: translate(-50%, 0);
+   border-radius: 50%;
+   border: 6px solid hsl(32, 94%, 68%);
+   /* Use a clip-path to hide and show the bits you want */
+   clip-path: polygon(0 0, 50% 50%, 100% 0);
+ }
+
+.loginForm{
+ padding: 5%;
+   border: 1px solid rgb(150, 147, 147);
+   background-color: #abcde6;
+   border-radius: 2%;
+   box-shadow: 5px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+
+
+.admin1{
+   background-color: #8da1ff;
+   padding: 10px;
+}
+
+/* CSS */
+.employe {
+  appearance: button;
+  background-color: transparent;
+  background-image: linear-gradient(to bottom, #fff, #dbe8f8);
+  border: 0 solid #e5e7eb;
+
+  box-sizing: border-box;
+  color: #072148;
+  column-gap: 1rem;
+  cursor: pointer;
+  display: flex;
+  font-family: ui-sans-serif,system-ui,-apple-system,system-ui,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+  font-size: 100%;
+  font-weight: 700;
+  line-height: 24px;
+  margin: 0;
+  outline: 2px solid transparent;
+  padding: 10px;
+  text-align: center;
+  text-transform: none;
+  transition: all .1s cubic-bezier(.4, 0, .2, 1);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  box-shadow: -6px 8px 10px rgba(10, 38, 81, 0.1),0px 2px 2px rgba(81,41,10,0.2);
+}
+ 
+.employe:active {
+  background-color: #f3f4f6;
+  box-shadow: -1px 2px 5px rgba(10, 38, 81, 0.1),0px 1px 1px rgba(81,41,10,0.15);
+  transform: translateY(0.125rem);
+}
+
+.employe:focus {
+  box-shadow: rgba(10, 38, 81, 0.1) 0 0 0 4px, -6px 8px 10px rgba(81,41,10,0.1), 0px 2px 2px rgba(81,41,10,0.2);
+}
+
+.admin1 {
+   appearance: button;
+   background-color: transparent;
+   background-image: linear-gradient(to bottom, #fff, #dbe8f8);
+   border: 0 solid #e5e7eb;
+   
+   box-sizing: border-box;
+   color: #072148;
+   column-gap: 1rem;
+   cursor: pointer;
+   display: flex;
+   font-family: ui-sans-serif,system-ui,-apple-system,system-ui,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+   font-size: 100%;
+   font-weight: 700;
+   line-height: 24px;
+   margin: 0;
+   outline: 2px solid transparent;
+   padding: 10px;
+   text-align: center;
+   text-transform: none;
+   transition: all .1s cubic-bezier(.4, 0, .2, 1);
+   user-select: none;
+   -webkit-user-select: none;
+   touch-action: manipulation;
+   box-shadow: -6px 8px 10px rgba(10, 38, 81, 0.1),0px 2px 2px rgba(81,41,10,0.2);
+ }
+ 
+ .admin1:active {
+   background-color: #f3f4f6;
+   box-shadow: -1px 2px 5px rgba(10, 38, 81, 0.1),0px 1px 1px rgba(81,41,10,0.15);
+   transform: translateY(0.125rem);
+ }
+ 
+ .admin1:focus {
+   box-shadow: rgba(10, 38, 81, 0.1) 0 0 0 4px, -6px 8px 10px rgba(81,41,10,0.1), 0px 2px 2px rgba(81,41,10,0.2);
+ }
+
+ .naviga {
+  background-color:#e9ecfa;
+  padding: 10px;
+  margin-top: 10px;
+  box-shadow: 5px 5px 5px 4px rgba(0.25, 0.5, 0, 0.5)
+}
+
+.ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.li {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.a {
+  text-decoration: none;
+  color: #333333;
+  padding: 5px 10px;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.a:hover {
+  color: #000;
+ 
+}
+
+
+.dec {
+  width: 10px;
+  background-color: #0a6bff;
+  border-radius: 4px;
+  border: 0;
+  box-shadow: rgba(1,60,136,.5) 0 -1px 3px 0 inset,rgba(0,44,97,.1) 0 3px 6px 0;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: inherit;
+  font-family: "Space Grotesk",-apple-system,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 24px;
+  margin-top: -7%;
+  position: relative;
+  text-align: center;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  vertical-align: baseline;
+  transition: all .2s cubic-bezier(.22, .61, .36, 1);
+}
+
+.dec:hover {
+  background-color: #065dd8;
+  transform: translateY(-2px);
+}
+
+@media (min-width: 768px) {
+  .dec {
+    padding: 10px 10px;
+    min-width: 110px;
+  }
+}
+
+
+
+.link{
+  width:100%;
+}
+
+.link:hover {
+  /* Add your styles for the active element here */
+  background-color: #afc5ff;
+  border-radius:10%;
+  color:#fff;
+}
+
+.link.active {
+  background-color: #f8f9fa; /* Set your desired background color */
+  color: white; /* Set your desired text color */
+}
+
+
+
+
+/* CSS */
+.button-90 {
+  color: #fff;
+  padding: 10px 20px;
+  height: 50px;
+  margin-left: 20px;
+  border-radius: 100px;
+  background-color: blue;
+  background-image: radial-gradient(93% 87% at 87% 89%, rgba(0, 0, 0, 0.23) 0%, transparent 86.18%), radial-gradient(66% 87% at 26% 20%, rgba(255, 255, 255, 0.41) 0%, rgba(255, 255, 255, 0) 69.79%, rgba(255, 255, 255, 0) 100%);
+  box-shadow: 2px 19px 31px rgba(0, 0, 0, 0.2);
+  font-weight: bold;
+  font-size: 12px;
+margin-top: 1%;
+  border: 0;
+
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+
+  cursor: pointer;
+}
